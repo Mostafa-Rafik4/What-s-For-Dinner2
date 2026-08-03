@@ -1,0 +1,234 @@
+.bg-icon-circle {
+        background-color: #f54900;
+      }
+      .icons i {
+        cursor: pointer;
+      }
+
+      .w-48 {
+        width: 48px !important;
+      }
+      .h-48 {
+        height: 48px !important;
+      }
+      .m-120 {
+        margin: 120px !important;
+      }
+      .border-8 {
+        border-bottom: #faf1d6 0.8px solid;
+      }
+
+      h1 {
+        color: #101828;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 32px;
+      }
+      .text p {
+        font-size: 14px;
+        font-weight: 400;
+        color: #6a7282;
+        line-height: 20px;
+      }
+
+      .icons .fa-bookmark,
+      .icons .fa-clock-rotate-left,
+      .icons .fa-gear {
+        transition: 0.2s all;
+        font-size: 20px;
+      }
+      .icons .fa-bookmark:hover,
+      .icons .fa-clock-rotate-left:hover,
+      .icons .fa-gear:hover {
+        color: #f54900;
+      }
+
+      .icons img {
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+        border: solid #ffb86a;
+      }
+
+      .p-32 {
+        padding-top: 32px;
+        padding-bottom: 32px;
+      }
+
+      .section-color {
+        background-color: #fffbea;
+      }
+
+      .num-of-stars{
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        color: #101828;
+      }
+      .num-of-reviews{
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #6a7282;
+      }
+
+      .top-span{
+        position: absolute;
+        top: 24px;
+        left: 24px;
+        background-color: white;
+      }
+      .bottom-span{
+        position: absolute;
+        bottom: 24px;
+        left: 50px;
+      }
+
+      .country{
+        color: #1447e6;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 16px;
+        background-color: #DBEAFE;
+      }
+      .hardness{
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 16px;
+        background-color: #DBFCE7;
+      }
+      h3{
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 40px;
+        color: #101828;
+      }
+      .special-color{
+        background-color: #fde7cc;
+        transition: 0.1s all;
+      }
+      .special-color:hover{
+        background-color: #FFD6A7;
+      }
+
+      .nav-pills {
+        border-bottom: 1px solid #dee2e6;
+        background: transparent;
+        color: #364153 !important;
+      }
+      
+      .nav-pills .nav-link {
+        color: #364153;
+        background: transparent !important;
+        border-radius: 0;
+        position: relative;
+        padding-bottom: 12px;
+        transition: 0.2s all;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+      }
+
+      .nav-pills .nav-link:hover {
+        color: #1f2631;
+      }
+
+      .nav-pills .nav-link.active {
+        background-color: white !important;
+        color: #e55c00 !important;
+      }
+
+      .nav-pills .nav-link.active i {
+        color: #F54900;
+      }
+
+      .nav-pills .nav-link.active::after {
+        content: '';
+        position: absolute;
+        bottom: -1px;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background-color: #ff6900;
+      }
+
+      .bg{
+        background-color: #FFF8ED;
+      }
+
+      .tabs-bg{
+        background-color: #FF6900 !important;
+      }
+      .num-bg-color{
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 16px;
+        width: 24px;
+        height: 24px;
+      }
+
+      .mx-h-1000{
+ max-height: 1000px;
+      }
+      .mx-h-400{
+        max-height: 300px;
+      }
+      .ing-disc{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #364153;
+      }
+
+      .icon-box {
+        width: 45px;
+        height: 45px;
+        font-size: 1.2rem;
+      }
+
+      .icon-calories {
+        background-color: #fff1e0;
+      }
+      .icon-protein {
+        background-color: #e6f0ff;
+      }
+      .icon-carbs {
+        background-color: #fdf5d3;
+      }
+      .icon-fat {
+        background-color: #ffe6e6;
+      }
+      .icon-fiber {
+        background-color: #e3f9e5;
+      }
+      .icon-sodium {
+        background-color: #fce8f3;
+      }
+
+      .text-orange { color: #ff8800; }
+      .text-blue { color: #3b82f6; }
+      .text-yellow { color: #d4a300; }
+      .text-red { color: #ef4444; }
+      .text-green { color: #22c55e; }
+      .text-pink { color: #ec4899; }
+
+      .chef-tip-bg {
+        background-color: #FFFBEB;
+      }
+      .chef-tip-icon {
+        background-color: #E17100 !important;
+      }
+      .chef-tip-border {
+        border-left-color: #FFB900 !important;
+      }
+
+      .custom-recipe-btn {
+    background: linear-gradient(135deg, #ff6900 0%, #ff3333 100%);
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .custom-recipe-btn:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #e05d00 0%, #e02929 100%);
+    color: #ffffff;
+  }
